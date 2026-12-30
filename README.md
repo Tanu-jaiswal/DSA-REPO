@@ -1,1 +1,78 @@
 # DSA-REPO
+
+<!---LeetHub Summary Start-->
+## LeetHub Summary
+
+| Total Solved | Easy | Medium | Hard |
+| ---: | ---: | ---: | ---: |
+| 28 | 19 | 7 | 2 |
+
+## Activity
+
+| Current Streak | Best Streak | Active Days |
+| ---: | ---: | ---: |
+| 2 days | 4 days | 10 |
+
+| Date | Problems |
+| --- | ---: |
+| 2026-08-17 | 2 |
+| 2026-12-19 | 3 |
+| 2026-12-20 | 5 |
+| 2026-12-21 | 5 |
+| 2026-12-24 | 2 |
+| 2026-12-25 | 3 |
+| 2026-12-26 | 2 |
+| 2026-12-27 | 2 |
+| 2026-12-29 | 2 |
+| 2026-12-30 | 2 |
+
+## Top Tags
+
+| Tag | Problems | Coverage |
+| --- | ---: | ---: |
+| String | 11 | 39% |
+| Array | 10 | 36% |
+| Math | 8 | 29% |
+| Two Pointers | 6 | 21% |
+| Hash Table | 5 | 18% |
+| Binary Tree | 3 | 11% |
+| Depth-First Search | 3 | 11% |
+| Sorting | 3 | 11% |
+| Tree | 3 | 11% |
+| Binary Search | 2 | 7% |
+
+## Topics
+
+| Topic | Problems |
+| --- | ---: |
+| [Array](Topics/array/) | 10 |
+| [Binary Search](Topics/binary-search/) | 2 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
+| [Binary Tree](Topics/binary-tree/) | 3 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
+| [Counting](Topics/counting/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 3 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Greedy](Topics/greedy/) | 1 |
+| [Hash Table](Topics/hash-table/) | 5 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
+| [Linked List](Topics/linked-list/) | 2 |
+| [Manacher](Topics/manacher/) | 1 |
+| [Math](Topics/math/) | 8 |
+| [Recursion](Topics/recursion/) | 2 |
+| [Simulation](Topics/simulation/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 1 |
+| [Sorting](Topics/sorting/) | 3 |
+| [Stack](Topics/stack/) | 2 |
+| [String](Topics/string/) | 11 |
+| [String Matching](Topics/string-matching/) | 1 |
+| [Tree](Topics/tree/) | 3 |
+| [Trie](Topics/trie/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Z Algorithm](Topics/z-algorithm/) | 1 |
+<!---LeetHub Summary End-->
