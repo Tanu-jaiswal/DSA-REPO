@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-30T17:29:44.145Z",
+  "updatedAt": "2026-12-30T17:30:13.597Z",
   "problems": [
     {
       "frontendId": "3545",
@@ -24,6 +24,26 @@
           "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java",
           "sha": "3368c5759f0073720bf2773cdc7aae7500e6c0d6",
           "lastSyncedAt": "2026-12-30T17:29:44.145Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "e29d5e4c452bc214435187827a6f579d6170903c",
+          "lastSyncedAt": "2026-12-30T17:30:13.597Z"
         }
       ]
     }
