@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T17:33:57.226Z",
+  "updatedAt": "2026-12-30T17:34:37.227Z",
   "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "0001-two-sum/",
+      "readmePath": "0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0001-two-sum.java",
+          "path": "0001-two-sum/0001-two-sum.java",
+          "sha": "06eb46acb04a085840e4dbeb4a904abbdc3bce88",
+          "lastSyncedAt": "2026-12-30T17:34:37.227Z"
+        }
+      ]
+    },
     {
       "frontendId": "3",
       "title": "Longest Substring Without Repeating Characters",
