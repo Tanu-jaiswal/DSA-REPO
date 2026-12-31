@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 30 | 20 | 7 | 3 |
+| 31 | 21 | 7 | 3 |
 
 ## Activity
 
@@ -25,29 +25,29 @@
 | 2026-12-27 | 2 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 37% |
-| String | 11 | 37% |
-| Math | 8 | 27% |
-| Two Pointers | 6 | 20% |
-| Hash Table | 5 | 17% |
+| Array | 12 | 39% |
+| String | 12 | 39% |
+| Math | 8 | 26% |
+| Hash Table | 6 | 19% |
+| Two Pointers | 6 | 19% |
 | Binary Tree | 3 | 10% |
 | Depth-First Search | 3 | 10% |
 | Sorting | 3 | 10% |
 | Tree | 3 | 10% |
-| Binary Search | 2 | 7% |
+| Binary Search | 2 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 11 |
+| [Array](Topics/array/) | 12 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
@@ -57,13 +57,13 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 2 |
-| [Counting](Topics/counting/) | 1 |
+| [Counting](Topics/counting/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -73,7 +73,7 @@
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 3 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 11 |
+| [String](Topics/string/) | 12 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
