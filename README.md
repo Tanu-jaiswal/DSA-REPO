@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 29 | 20 | 7 | 2 |
+| 30 | 20 | 7 | 3 |
 
 ## Activity
 
@@ -25,16 +25,16 @@
 | 2026-12-27 | 2 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 11 | 38% |
-| Array | 10 | 34% |
-| Math | 8 | 28% |
-| Two Pointers | 6 | 21% |
+| Array | 11 | 37% |
+| String | 11 | 37% |
+| Math | 8 | 27% |
+| Two Pointers | 6 | 20% |
 | Hash Table | 5 | 17% |
 | Binary Tree | 3 | 10% |
 | Depth-First Search | 3 | 10% |
@@ -46,7 +46,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 11 |
+| [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
