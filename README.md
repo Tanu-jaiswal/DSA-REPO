@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 28 | 19 | 7 | 2 |
+| 29 | 20 | 7 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 10 |
+| 3 days | 4 days | 11 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,20 +25,21 @@
 | 2026-12-27 | 2 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 11 | 39% |
-| Array | 10 | 36% |
-| Math | 8 | 29% |
+| String | 11 | 38% |
+| Array | 10 | 34% |
+| Math | 8 | 28% |
 | Two Pointers | 6 | 21% |
-| Hash Table | 5 | 18% |
-| Binary Tree | 3 | 11% |
-| Depth-First Search | 3 | 11% |
-| Sorting | 3 | 11% |
-| Tree | 3 | 11% |
+| Hash Table | 5 | 17% |
+| Binary Tree | 3 | 10% |
+| Depth-First Search | 3 | 10% |
+| Sorting | 3 | 10% |
+| Tree | 3 | 10% |
 | Binary Search | 2 | 7% |
 
 ## Topics
@@ -58,6 +59,7 @@
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
