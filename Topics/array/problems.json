@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T05:48:59.115Z",
+  "updatedAt": "2026-12-31T05:51:05.615Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
           "sha": "146441d011e5fd08a46c6a21fa9b542daaf74227",
           "lastSyncedAt": "2026-12-30T17:34:13.020Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2085",
+      "title": "Count Common Words With One Occurrence",
+      "slug": "count-common-words-with-one-occurrence",
+      "problemName": "2085-count-common-words-with-one-occurrence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+      "folderPath": "2085-count-common-words-with-one-occurrence/",
+      "readmePath": "2085-count-common-words-with-one-occurrence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2085-count-common-words-with-one-occurrence.java",
+          "path": "2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.java",
+          "sha": "621d6d30327032ae00d0347d57a585b8f54ae581",
+          "lastSyncedAt": "2026-12-31T05:51:05.615Z"
         }
       ]
     },
