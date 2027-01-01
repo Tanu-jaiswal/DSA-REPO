@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 22 | 8 | 4 |
+| 35 | 22 | 9 | 4 |
 
 ## Activity
 
@@ -26,19 +26,19 @@
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 3 |
+| 2027-01-01 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 13 | 38% |
-| String | 12 | 35% |
-| Math | 8 | 24% |
-| Two Pointers | 7 | 21% |
-| Hash Table | 6 | 18% |
-| Binary Search | 4 | 12% |
-| Sorting | 4 | 12% |
+| Array | 14 | 40% |
+| String | 12 | 34% |
+| Math | 8 | 23% |
+| Two Pointers | 7 | 20% |
+| Hash Table | 6 | 17% |
+| Binary Search | 5 | 14% |
+| Sorting | 4 | 11% |
 | Binary Tree | 3 | 9% |
 | Depth-First Search | 3 | 9% |
 | Dynamic Programming | 3 | 9% |
@@ -48,9 +48,9 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 13 |
+| [Array](Topics/array/) | 14 |
 | [Backtracking](Topics/backtracking/) | 1 |
-| [Binary Search](Topics/binary-search/) | 4 |
+| [Binary Search](Topics/binary-search/) | 5 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
@@ -71,11 +71,13 @@
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 8 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Ordered Set](Topics/ordered-set/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
-| [Stack](Topics/stack/) | 2 |
+| [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 12 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
