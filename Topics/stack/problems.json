@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-30T17:31:56.979Z",
+  "updatedAt": "2027-01-01T06:45:50.120Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "92b65315077da0f6f3118025fc2241f3d35a22b4",
           "lastSyncedAt": "2026-12-30T17:28:59.084Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "problemName": "0456-132-pattern",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+      "folderPath": "0456-132-pattern/",
+      "readmePath": "0456-132-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0456-132-pattern.java",
+          "path": "0456-132-pattern/0456-132-pattern.java",
+          "sha": "e097e45304be99c65d3699a6b3430aa2ad48a1f9",
+          "lastSyncedAt": "2027-01-01T06:45:50.120Z"
         }
       ]
     }
