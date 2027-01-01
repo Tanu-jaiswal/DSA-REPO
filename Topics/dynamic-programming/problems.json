@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-30T17:33:26.681Z",
+  "updatedAt": "2027-01-01T06:30:08.244Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "0d891d7b382ecdbee6158e1d1d5fb68f85c4017e",
           "lastSyncedAt": "2026-12-30T17:33:26.681Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "354",
+      "title": "Russian Doll Envelopes",
+      "slug": "russian-doll-envelopes",
+      "problemName": "0354-russian-doll-envelopes",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/russian-doll-envelopes/",
+      "folderPath": "0354-russian-doll-envelopes/",
+      "readmePath": "0354-russian-doll-envelopes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0354-russian-doll-envelopes.java",
+          "path": "0354-russian-doll-envelopes/0354-russian-doll-envelopes.java",
+          "sha": "f388ed9eb893f0bb18b8ad0deb77abdaf6147600",
+          "lastSyncedAt": "2027-01-01T06:30:08.244Z"
         }
       ]
     },
