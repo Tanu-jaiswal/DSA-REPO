@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 22 | 7 | 3 |
+| 33 | 22 | 8 | 3 |
 
 ## Activity
 
@@ -26,22 +26,22 @@
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 38% |
-| String | 12 | 38% |
-| Math | 8 | 25% |
-| Hash Table | 6 | 19% |
-| Two Pointers | 6 | 19% |
+| Array | 12 | 36% |
+| String | 12 | 36% |
+| Math | 8 | 24% |
+| Two Pointers | 7 | 21% |
+| Hash Table | 6 | 18% |
 | Binary Search | 3 | 9% |
 | Binary Tree | 3 | 9% |
 | Depth-First Search | 3 | 9% |
+| Linked List | 3 | 9% |
 | Sorting | 3 | 9% |
-| Tree | 3 | 9% |
 
 ## Topics
 
@@ -67,7 +67,7 @@
 | [Hash Table](Topics/hash-table/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 3 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 8 |
 | [Recursion](Topics/recursion/) | 2 |
@@ -79,6 +79,6 @@
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
