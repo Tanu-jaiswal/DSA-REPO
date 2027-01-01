@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 21 | 7 | 3 |
+| 32 | 22 | 7 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 4 days | 11 |
+| 4 days | 4 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -26,21 +26,22 @@
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 3 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 39% |
-| String | 12 | 39% |
-| Math | 8 | 26% |
+| Array | 12 | 38% |
+| String | 12 | 38% |
+| Math | 8 | 25% |
 | Hash Table | 6 | 19% |
 | Two Pointers | 6 | 19% |
-| Binary Tree | 3 | 10% |
-| Depth-First Search | 3 | 10% |
-| Sorting | 3 | 10% |
-| Tree | 3 | 10% |
-| Binary Search | 2 | 6% |
+| Binary Search | 3 | 9% |
+| Binary Tree | 3 | 9% |
+| Depth-First Search | 3 | 9% |
+| Sorting | 3 | 9% |
+| Tree | 3 | 9% |
 
 ## Topics
 
@@ -49,7 +50,7 @@
 | [Algorithm X](Topics/algorithm-x/) | 1 |
 | [Array](Topics/array/) | 12 |
 | [Backtracking](Topics/backtracking/) | 1 |
-| [Binary Search](Topics/binary-search/) | 2 |
+| [Binary Search](Topics/binary-search/) | 3 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
@@ -64,6 +65,7 @@
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 6 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
