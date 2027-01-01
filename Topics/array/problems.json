@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T06:30:08.244Z",
+  "updatedAt": "2027-01-01T06:45:50.120Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0354-russian-doll-envelopes/0354-russian-doll-envelopes.java",
           "sha": "f388ed9eb893f0bb18b8ad0deb77abdaf6147600",
           "lastSyncedAt": "2027-01-01T06:30:08.244Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "problemName": "0456-132-pattern",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+      "folderPath": "0456-132-pattern/",
+      "readmePath": "0456-132-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0456-132-pattern.java",
+          "path": "0456-132-pattern/0456-132-pattern.java",
+          "sha": "e097e45304be99c65d3699a6b3430aa2ad48a1f9",
+          "lastSyncedAt": "2027-01-01T06:45:50.120Z"
         }
       ]
     },
