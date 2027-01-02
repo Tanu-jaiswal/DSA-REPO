@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 35 | 22 | 9 | 4 |
+| 36 | 23 | 9 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 12 |
+| 5 days | 5 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,21 +27,22 @@
 | 2026-12-30 | 2 |
 | 2026-12-31 | 3 |
 | 2027-01-01 | 4 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 40% |
-| String | 12 | 34% |
-| Math | 8 | 23% |
-| Two Pointers | 7 | 20% |
-| Hash Table | 6 | 17% |
+| Array | 14 | 39% |
+| String | 13 | 36% |
+| Math | 8 | 22% |
+| Hash Table | 7 | 19% |
+| Two Pointers | 7 | 19% |
 | Binary Search | 5 | 14% |
 | Sorting | 4 | 11% |
-| Binary Tree | 3 | 9% |
-| Depth-First Search | 3 | 9% |
-| Dynamic Programming | 3 | 9% |
+| Binary Tree | 3 | 8% |
+| Depth-First Search | 3 | 8% |
+| Dynamic Programming | 3 | 8% |
 
 ## Topics
 
@@ -64,7 +65,7 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
@@ -78,7 +79,7 @@
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
