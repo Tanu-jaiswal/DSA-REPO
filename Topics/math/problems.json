@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T06:34:51.737Z",
+  "updatedAt": "2027-01-02T06:52:04.207Z",
   "problems": [
     {
       "frontendId": "2",
@@ -124,6 +124,26 @@
           "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.java",
           "sha": "06d210d63ace7ab0644bb5165940380cee004091",
           "lastSyncedAt": "2026-12-30T17:31:09.389Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3345",
+      "title": "Smallest Divisible Digit Product I",
+      "slug": "smallest-divisible-digit-product-i",
+      "problemName": "3345-smallest-divisible-digit-product-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-divisible-digit-product-i/",
+      "folderPath": "3345-smallest-divisible-digit-product-i/",
+      "readmePath": "3345-smallest-divisible-digit-product-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3345-smallest-divisible-digit-product-i.java",
+          "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.java",
+          "sha": "591fe65ec31cfe13c0757f2f16be2256439ad4d9",
+          "lastSyncedAt": "2027-01-02T06:52:04.207Z"
         }
       ]
     },
