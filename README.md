@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 36 | 23 | 9 | 4 |
+| 37 | 24 | 9 | 4 |
 
 ## Activity
 
@@ -27,15 +27,15 @@
 | 2026-12-30 | 2 |
 | 2026-12-31 | 3 |
 | 2027-01-01 | 4 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 39% |
-| String | 13 | 36% |
-| Math | 8 | 22% |
+| Array | 14 | 38% |
+| String | 13 | 35% |
+| Math | 9 | 24% |
 | Hash Table | 7 | 19% |
 | Two Pointers | 7 | 19% |
 | Binary Search | 5 | 14% |
@@ -63,6 +63,7 @@
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Enumeration](Topics/enumeration/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 7 |
@@ -71,7 +72,7 @@
 | [Linked List](Topics/linked-list/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
